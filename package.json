@@ -1,0 +1,12 @@
+{
+  "name": "weweb-job-board",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Searchable jobs, featured listings and job search for WeWeb",
+  "scripts": {
+    "build": "weweb build --type=wwobject --name=weweb-job-board",
+    "serve": "weweb serve",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": { "@weweb/cli": "3.8.17" }
+}
